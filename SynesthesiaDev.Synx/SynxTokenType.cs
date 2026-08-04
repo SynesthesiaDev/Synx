@@ -1,9 +1,9 @@
 ﻿// Copyright (c) 2026 SynesthesiaDev <synesthesiadev@proton.me>. Licensed under the MIT Licence.
 // See the LICENCE file in the repository root for full licence text.
 
-namespace SYML;
+namespace SynesthesiaDev.Synx;
 
-public enum TokenType
+public enum SynxTokenType
 {
     Identifier,
     QuotedString,
@@ -22,6 +22,8 @@ public enum TokenType
     True,
     False,
     Null,
-    Datetime,
-    EOF
+    Hex,
+    Binary,
+    EOF,
+    BadCharacter
 }

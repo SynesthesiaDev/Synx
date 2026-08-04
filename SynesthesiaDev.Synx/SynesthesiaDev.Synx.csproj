@@ -6,4 +6,8 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="SynesthesiaUtils" Version="2026.804.0" />
+    </ItemGroup>
+
 </Project>

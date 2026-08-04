@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SynesthesiaDev.Synx", "SynesthesiaDev.Synx\SynesthesiaDev.Synx.csproj", "{3364FA9E-1E3E-4F04-AB8F-B1E31C4A4406}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SynesthesiaDev.Synx.Playground", "SynesthesiaDev.Synx.Playground\SynesthesiaDev.Synx.Playground.csproj", "{C19C91AC-5817-4F80-BC0E-DF69500B45E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SynesthesiaDev.Synx.Codon", "SynesthesiaDev.Synx.Codon\SynesthesiaDev.Synx.Codon.csproj", "{52A068D6-584F-44AB-907B-D66378EB34CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3364FA9E-1E3E-4F04-AB8F-B1E31C4A4406}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3364FA9E-1E3E-4F04-AB8F-B1E31C4A4406}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3364FA9E-1E3E-4F04-AB8F-B1E31C4A4406}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3364FA9E-1E3E-4F04-AB8F-B1E31C4A4406}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C19C91AC-5817-4F80-BC0E-DF69500B45E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C19C91AC-5817-4F80-BC0E-DF69500B45E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C19C91AC-5817-4F80-BC0E-DF69500B45E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C19C91AC-5817-4F80-BC0E-DF69500B45E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52A068D6-584F-44AB-907B-D66378EB34CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52A068D6-584F-44AB-907B-D66378EB34CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52A068D6-584F-44AB-907B-D66378EB34CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52A068D6-584F-44AB-907B-D66378EB34CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,40 @@
+Test = "testing testing"
+Double = 5.4
+Int = 727
+Long = 9223372036854775805l
+Float = 6.7f
+Double2 = 6.7
+Nullable = null
+Gay = true
+Cool = false
+
+List = ["test", "ing", "gay"]
+EmptyList = []
+ListWithMultipleThings = ["gay", 1, 6f]
+
+SimpleObject = {
+    Objecting = true
+    Alpha = {
+        NullableMuch = null
+    }
+    Bravo = {
+        ObjectInObject = {
+            Woah = "yes"
+        }
+    }
+}
+
+Name = "Maya"
+Age = 2.5
+Gay = true
+FavouriteThing = null
+Pets = [
+    {
+        Name = "Big one"
+        Age = 1
+    },
+    {
+        Name = "Small one"
+        Age = 0
+    }
+]

@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="SynesthesiaDev.Codon.Codec" Version="2026.730.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\SynesthesiaDev.Synx\SynesthesiaDev.Synx.csproj" />
+    </ItemGroup>
+
+</Project>
