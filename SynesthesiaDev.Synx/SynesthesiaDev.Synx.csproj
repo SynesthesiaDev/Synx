@@ -1,13 +1,20 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-    <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
-        <ImplicitUsings>enable</ImplicitUsings>
-        <Nullable>enable</Nullable>
-    </PropertyGroup>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
 
-    <ItemGroup>
-      <PackageReference Include="SynesthesiaUtils" Version="2026.804.0" />
-    </ItemGroup>
+    <Authors>SynesthesiaDev_</Authors>
+    <Description>Decoder and Encoder for the Synx markup language</Description>
+    <RepositoryUrl>https://github.com/SynesthesiaDev/Synx</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>SynesthesiaDev.Synx</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SynesthesiaUtils" Version="2026.804.0"/>
+  </ItemGroup>
 
 </Project>

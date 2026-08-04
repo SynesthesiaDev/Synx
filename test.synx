@@ -1,18 +1,15 @@
 Test = "testing testing"
 Double = 5.4
 Int = 727
-Long = 9223372036854775805l
+Long = 9223372036854775807l
 Float = 6.7f
-Double2 = 6.7
-Nullable = null
-Gay = true
-Cool = false
+Booleaning = true
 
-List = ["test", "ing", "gay"]
 EmptyList = []
-ListWithMultipleThings = ["gay", 1, 6f]
+Homogeneous = ["im", "so", "very", "gay"]
+Heterogeneous = [6.7f, { Yeah = "very strong type yep.." }, 727, ["When would you even use this", false], null]
 
-SimpleObject = {
+Object = {
     Objecting = true
     Alpha = {
         NullableMuch = null
@@ -23,18 +20,3 @@ SimpleObject = {
         }
     }
 }
-
-Name = "Maya"
-Age = 2.5
-Gay = true
-FavouriteThing = null
-Pets = [
-    {
-        Name = "Big one"
-        Age = 1
-    },
-    {
-        Name = "Small one"
-        Age = 0
-    }
-]
