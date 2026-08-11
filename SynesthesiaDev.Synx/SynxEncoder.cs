@@ -1,6 +1,7 @@
 ﻿// Copyright (c) 2026 SynesthesiaDev <synesthesiadev@proton.me>. Licensed under the MIT Licence.
 // See the LICENCE file in the repository root for full licence text.
 
+using System.Globalization;
 using System.Text;
 using SynesthesiaDev.Synx.Exceptions;
 using SynesthesiaDev.Synx.Types;
@@ -11,6 +12,7 @@ public static class SynxEncoder
 {
     public static string Encode(ISynxElement root)
     {
+        CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
         if (root is not SynxObject obj)
             throw new SynxEncodingException("SynesthesiaDev.Synx documents must have an object at the root");
 
@@ -90,8 +92,8 @@ public static class SynxEncoder
             SynxType.Boolean => (bool)prim.Value! ? "true" : "false",
             SynxType.Int => prim.Value!.ToString(),
             SynxType.Long => $"{prim.Value}l",
-            SynxType.Float => $"{prim.Value}f",
-            SynxType.Double => prim.Value!.ToString(),
+            SynxType.Float => FormattableString.Invariant($"{prim.Value}f"),
+            SynxType.Double => FormattableString.Invariant($"{prim.Value}"),
             _ => throw new SynxEncodingException($"Unknown primitive type: {prim.Type}")
         });
     }
