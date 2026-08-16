@@ -26,13 +26,13 @@ public class SynxTranscoder : ITranscoder<ISynxElement>
     {
         public IVirtualMapBuilder<ISynxElement> Put(ISynxElement key, ISynxElement value)
         {
-            map.Add(key.Primitive().AsString(), value);
+            map[key.Primitive().AsString()] = value;
             return this;
         }
 
         public IVirtualMapBuilder<ISynxElement> Put(string key, ISynxElement value)
         {
-            map.Add(key, value);
+            map[key] = value;
             return this;
         }
 
