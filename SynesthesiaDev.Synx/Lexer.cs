@@ -104,6 +104,8 @@ public class Lexer(string source, string file)
 
     private SynxToken readLongString()
     {
+        var startLine = line;
+        var startColumn = col;
         Advance();
         Advance();
         Advance();
@@ -111,7 +113,7 @@ public class Lexer(string source, string file)
 
         while (true)
         {
-            if (atEnd) throw new Exception($"Unterminated long string starting at line {line}");
+            if (atEnd) throw new Exceptions.SynxDecodingException($"Unterminated long string starting at line {startLine}, col {startColumn}");
             if (Current == '"' && Peek() == '"' && Peek(2) == '"')
             {
                 Advance();
@@ -173,12 +175,14 @@ public class Lexer(string source, string file)
 
     private SynxToken readLiteralString()
     {
+        var startLine = line;
+        var startColumn = col;
         Advance();
         var sb = new StringBuilder();
 
         while (true)
         {
-            if (atEnd) break;
+            if (atEnd) throw new Exceptions.SynxDecodingException($"Unterminated literal string starting at line {startLine}, col {startColumn}");
             if (Current == '\'')
             {
                 Advance();
@@ -194,12 +198,14 @@ public class Lexer(string source, string file)
 
     private SynxToken readBasicString()
     {
+        var startLine = line;
+        var startColumn = col;
         Advance();
         var sb = new StringBuilder();
 
         while (true)
         {
-            if (atEnd) break;
+            if (atEnd) throw new Exceptions.SynxDecodingException($"Unterminated string starting at line {startLine}, col {startColumn}");
             if (Current == '"')
             {
                 Advance();
@@ -231,7 +237,7 @@ public class Lexer(string source, string file)
             't' => '\t',
             '"' => '"',
             '\\' => '\\',
-            _ => throw new Exception($"Unknown escape sequence '\\{c}' at line {line}")
+            _ => throw new Exceptions.SynxDecodingException($"Unknown escape sequence '\\{c}' at line {line}, col {col}")
         };
     }
 

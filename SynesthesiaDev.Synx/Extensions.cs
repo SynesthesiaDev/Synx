@@ -13,17 +13,17 @@ public static class Extensions
 
         public SynxPrimitive Primitive()
         {
-            return obj is not SynxPrimitive synx ? throw new InvalidOperationException("Object is not primitive") : synx;
+            return obj as SynxPrimitive ?? throw new InvalidOperationException("Object is not primitive");
         }
 
         public SynxList List()
         {
-            return obj is not SynxList list ? throw new InvalidOperationException("Object is not primitive") : list;
+            return obj as SynxList ?? throw new InvalidOperationException("Object is not primitive");
         }
 
         public SynxObject Object()
         {
-            return obj is not SynxObject synxObject ? throw new InvalidOperationException("Object is not object") : synxObject;
+            return obj as SynxObject ?? throw new InvalidOperationException("Object is not object");
         }
     }
 

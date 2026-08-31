@@ -41,7 +41,7 @@ public class SynxTranscoder : ITranscoder<ISynxElement>
 
     private class SynxVirtualMap(SynxObject synxObject) : IVirtualMap<ISynxElement>
     {
-        public List<string> GetKeys() => synxObject.Keys.ToList();
+        public List<string> GetKeys() => [.. synxObject.Keys];
 
         public bool HasValue(string key) => synxObject.ContainsKey(key);
 

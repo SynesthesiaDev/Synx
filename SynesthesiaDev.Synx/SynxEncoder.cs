@@ -14,7 +14,7 @@ public static class SynxEncoder
     {
         CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
         if (root is not SynxObject obj)
-            throw new SynxEncodingException("SynesthesiaDev.Synx documents must have an object at the root");
+            throw new SynxEncodingException("Synx documents must have an object at the root");
 
         var sb = new StringBuilder();
         writeObjectFields(sb, obj, indent: 0);

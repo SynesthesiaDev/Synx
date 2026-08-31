@@ -9,6 +9,8 @@ EmptyList = []
 Homogeneous = ["im", "so", "very", "gay"]
 Heterogeneous = [6.7f, { Yeah = "very strong type yep.." }, 727, ["When would you even use this", false], null]
 
+// comment much
+
 Object = {
     Objecting = true
     Alpha = {
