@@ -13,8 +13,4 @@
     <ProjectReference Include="..\SynesthesiaDev.Synx\SynesthesiaDev.Synx.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <PackageReference Include="SynesthesiaDev.Codon.Codec" Version="2026.730.0"/>
-  </ItemGroup>
-
 </Project>

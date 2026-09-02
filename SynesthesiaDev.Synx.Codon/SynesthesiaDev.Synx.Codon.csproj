@@ -15,7 +15,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="SynesthesiaDev.Codon.Codec" Version="2026.730.0"/>
+    <PackageReference Include="SynesthesiaDev.Codon.Codec" Version="2026.902.0" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,5 +1,6 @@
 ﻿using Codon.Codec.Transcoder;
 using Synesthesia.Utils.Extensions;
+using SynesthesiaDev.Synx.Exceptions;
 using SynesthesiaDev.Synx.Types;
 
 namespace SynesthesiaDev.Synx.Codon;
@@ -89,4 +90,14 @@ public class SynxTranscoder : ITranscoder<ISynxElement>
     public IVirtualMapBuilder<ISynxElement> EncodeMap() => new SynxVirtualMapBuilder(new Dictionary<string, ISynxElement>());
 
     public IVirtualMap<ISynxElement> DecodeMap(ISynxElement value) => new SynxVirtualMap(value.Object());
+
+    public ISynxElement DecodeObjectFromString(string body)
+    {
+        return body.ToSynxObject();
+    }
+
+    public string EncodeObjectToString(ISynxElement value)
+    {
+        return value is not SynxObject ? throw new SynxEncodingException("Can only encode Synx Objects") : value.Object().EncodeToString();
+    }
 }
