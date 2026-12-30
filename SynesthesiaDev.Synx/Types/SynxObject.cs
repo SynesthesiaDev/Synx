@@ -34,6 +34,8 @@ public class SynxObject(Dictionary<string, ISynxElement> map) : ISynxElement, IR
     public long GetLong(string key) => getPrimitiveValue<long>(SynxType.Long, key);
     public bool GetBoolean(string key) => getPrimitiveValue<bool>(SynxType.Boolean, key);
 
+    public void Add(string key, ISynxElement value) => map[key] = value;
+
     public SynxList GetList(string key)
     {
         if (!ContainsKey(key)) throw new KeyNotFoundException($"Key {key} not found in object");

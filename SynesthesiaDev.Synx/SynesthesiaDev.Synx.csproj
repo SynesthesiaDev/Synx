@@ -14,7 +14,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="SynesthesiaUtils" Version="2026.804.0"/>
+    <PackageReference Include="SynesthesiaUtils" Version="2026.1212.0" />
   </ItemGroup>
 
 </Project>
