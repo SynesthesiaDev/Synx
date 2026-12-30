@@ -82,4 +82,12 @@ public class SynxLanguageTests
         var path = Path.Combine(AppContext.BaseDirectory, "test.synx");
         return File.ReadAllText(path).ToSynxObject();
     }
+
+
+    [Test]
+    public void ParsesDoubleCorrectly()
+    {
+        var obj = "Double = 0d".ToSynxObject();
+        Assert.That(obj.GetDouble("Double"), Is.EqualTo(0.0));
+    }
 }

@@ -121,6 +121,7 @@ public class SynxDecoder(List<SynxToken> tokens)
                 Advance();
                 break;
             }
+
             if (!isFirst)
             {
                 Expect(SynxTokenType.Comma);
@@ -144,6 +145,12 @@ public class SynxDecoder(List<SynxToken> tokens)
         var token = Advance();
 
         var text = token.Text.ToLowerInvariant();
+
+        if (token.Type == SynxTokenType.Double && !text.Contains('.'))
+        {
+            if (text.Contains('d')) text = text.RemoveSuffix("d");
+            text = $"{text}.0d";
+        }
 
         return token.Type switch
         {

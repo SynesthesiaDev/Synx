@@ -93,7 +93,7 @@ public static class SynxEncoder
             SynxType.Int => prim.Value!.ToString(),
             SynxType.Long => $"{prim.Value}l",
             SynxType.Float => FormattableString.Invariant($"{prim.Value}f"),
-            SynxType.Double => FormattableString.Invariant($"{prim.Value}"),
+            SynxType.Double => FormattableString.Invariant($"{prim.Value}d"),
             _ => throw new SynxEncodingException($"Unknown primitive type: {prim.Type}")
         });
     }
